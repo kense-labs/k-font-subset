@@ -1,7 +1,7 @@
 namespace font_subset;
 
 import std;
-import .internal.core;
+import .internal.font_subset_core;
 
 struct SubsetPlan {
     ok:          bool = false,
@@ -25,5 +25,5 @@ fn export_subset(total_glyphs: i64, req_glyphs: i64, has_notdef: bool, avg_bytes
     if kept > total_glyphs {
         return SubsetPlan { ok: false, rc: 2, .. };
     }
-    return SubsetPlan { ok: true, rc: 0, kept_glyphs: kept, out_bytes: core::estimate_bytes(kept, avg_bytes) };
+    return SubsetPlan { ok: true, rc: 0, kept_glyphs: kept, out_bytes: font_subset_core::estimate_bytes(kept, avg_bytes) };
 }
