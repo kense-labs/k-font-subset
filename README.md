@@ -1,6 +1,6 @@
 # k-font-subset
 
-K1292 · 字体子集导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1292 · 字体子集导出 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 字体子集裁剪规划器，按保留字形集合计算子集保留数（强制保留 `.notdef` 0 号字形）并估算裁剪后字节大小。
 
@@ -11,7 +11,7 @@ K1292 · 字体子集导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import font_subset;`：
 
 ```sh
-k add kense-labs/k-font-subset --version "^0.1.0"
+k add kense-labs/k-font-subset --version "^0.1.1"
 k lock
 k audit
 ```
